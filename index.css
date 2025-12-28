@@ -17,6 +17,7 @@ main {
 main, 
 header {
     display: flex;
+    gap: 20px;
     justify-content: center;
     align-items: center;
 }
@@ -46,4 +47,15 @@ header {
 
 .option-color-scheme{
     border: none;
+}
+
+.color-scheme-section {
+    display: flex;
+    gap: 10px;
+}
+
+.color-box {
+  width: 6.2vw;
+  height: 20vh;
+  margin-bottom: 1em;
 }
