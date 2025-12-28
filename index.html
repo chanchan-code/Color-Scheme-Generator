@@ -4,8 +4,35 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Document</title>
+
+    <link href="/index.css" rel="stylesheet">
 </head>
 <body>
-    
+    <main>
+        <header>
+            <input class="Color-selection" type="color" aria-label="Color-selection" id="color-selection">
+
+            <select class="category-scheme" id="category-scheme" name="category" required>
+                <option class="option-color-scheme" value="monochrome">monochrome</option>
+                <option class="option-color-scheme" value="monochrome-dark">monochrome-dark</option>
+                <option class="option-color-scheme" value="monochrome-light">monochrome-light</option>
+                <option class="option-color-scheme" value="analogic">Analogic</option>            
+                <option class="option-color-scheme" value="complement">Complement</option>
+                <option class="option-color-scheme" value="analogic-complement">Analogic-complement</option>
+                <option class="option-color-scheme" value="triad">Triad</option>
+                <option class="option-color-scheme" value="quad">Quad</option>
+            </select>
+
+            <button class="color-scheme-btn" id="color-scheme-btn">Get color scheme</button>
+
+        </header>
+
+        <section class="Color-scheme-section">
+
+        </section>
+        
+    </main>
+
+    <script src="/index.js"></script>
 </body>
 </html>
