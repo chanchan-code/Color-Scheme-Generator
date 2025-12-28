@@ -40,6 +40,7 @@ function renderHtmlColor(colors) {
 
     colorBox.addEventListener("click", () => {
       navigator.clipboard.writeText(hex);
+      alert("copied!")
     });
 
     wrapper.appendChild(colorBox);
